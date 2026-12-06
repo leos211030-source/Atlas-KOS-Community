@@ -29,4 +29,4 @@ The demo uses synthetic inputs only. Production integrations, Telegram, live cre
 Evaluate Grok API / Grok Build integration with explicit approvals, bounded tasks and independent evidence review. No Grok integration or live benchmark is claimed.
 
 ## Security and license
-See SECURITY.md. This is an experimental reference implementation, not a security boundary. Public distribution and licensing are pending owner review. No open-source license is granted by this staging copy.
+See SECURITY.md. This is an experimental reference implementation, not a security boundary. Released under the [MIT License](LICENSE).
